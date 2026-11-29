@@ -10,7 +10,7 @@
   --warn-bg: #fff4dc; --warn-ink: #7a5310; --hot-bg: #ffe9e5; --hot-ink: #c23a26;
   --new-bg: #ffd86b; --new-ink: #4a3500; --tobe-bg: #e2f4f2; --tobe-ink: #0d7c76;
   --c-scholarship: #2f9e6e; --c-event: #7c5cdb; --c-lol: #3d4fc4; --c-drink: #c27c0e;
-  --c-concert: #d6457f; --c-season: #0f8b8d; --c-youth: #3b74d9; --c-popups: #d0631b;
+  --c-concert: #d6457f; --c-season: #0f8b8d; --c-youth: #3b74d9; --c-etc: #6b7280; --c-popups: #d0631b;
   --f-display: "IBM Plex Sans KR", "Noto Sans KR", "Malgun Gothic", sans-serif;
   --f-body: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   --f-num: "IBM Plex Mono", ui-monospace, monospace;
@@ -21,7 +21,7 @@
   --warn-bg: #3a2f17; --warn-ink: #f2cf86; --hot-bg: #43201b; --hot-ink: #ff9b8a;
   --new-bg: #5b4a12; --new-ink: #ffe28f; --tobe-bg: #123433; --tobe-ink: #7fd8d1;
   --c-scholarship: #4cc28f; --c-event: #a58cf0; --c-lol: #8796f3; --c-drink: #e3a640;
-  --c-concert: #f07aa8; --c-season: #45c3c4; --c-youth: #79a6f2; --c-popups: #f0904f;
+  --c-concert: #f07aa8; --c-season: #45c3c4; --c-youth: #79a6f2; --c-etc: #a3abb8; --c-popups: #f0904f;
   color-scheme: dark; } }
 :root[data-theme="dark"] {
   --bg: #11151d; --surface: #191f2a; --ink: #e8ecf3; --sub: #9aa4b6; --line: #2a3242;
@@ -29,7 +29,7 @@
   --warn-bg: #3a2f17; --warn-ink: #f2cf86; --hot-bg: #43201b; --hot-ink: #ff9b8a;
   --new-bg: #5b4a12; --new-ink: #ffe28f; --tobe-bg: #123433; --tobe-ink: #7fd8d1;
   --c-scholarship: #4cc28f; --c-event: #a58cf0; --c-lol: #8796f3; --c-drink: #e3a640;
-  --c-concert: #f07aa8; --c-season: #45c3c4; --c-youth: #79a6f2; --c-popups: #f0904f;
+  --c-concert: #f07aa8; --c-season: #45c3c4; --c-youth: #79a6f2; --c-etc: #a3abb8; --c-popups: #f0904f;
   color-scheme: dark; }
 
 * { box-sizing: border-box; }
@@ -121,7 +121,7 @@ main { padding-block: 14px 48px; display: grid; gap: 22px; }
 <script>
 const CATS = [
   ["scholarship", "생활비 장학금"], ["event", "게임·해리포터"], ["lol", "롤·LCK"],
-  ["drink", "술"], ["concert", "콘서트"], ["season", "서울 계절 행사"], ["youth", "청년 혜택"]
+  ["drink", "술"], ["concert", "콘서트"], ["season", "서울 계절 행사"], ["youth", "청년 혜택"], ["etc", "기타 서울 행사"]
 ];
 const NAME = Object.fromEntries(CATS);
 const WD = "일월화수목금토";
